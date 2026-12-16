@@ -1,0 +1,16 @@
+# Godot 4 cache & local runtime logs
+.godot/
+*.log
+live_err.txt
+test_out.txt
+test_err.txt
+
+# Local machine launcher shortcuts (contain local drive paths)
+play.bat
+open_editor.bat
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
